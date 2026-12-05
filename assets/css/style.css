@@ -131,21 +131,10 @@ p { margin: 0 0 1em; }
   line-height: 1;
   white-space: nowrap;
 }
-.logo-mark {
-  width: 28px;
-  height: 28px;
-  border-radius: 8px;
-  background: var(--accent);
-  position: relative;
+.logo-mark {                  /* simbolo: assets/img/favicon.svg */
+  width: 30px;
+  height: 30px;
   flex: none;
-}
-.logo-mark::after {           /* triangolo "play" */
-  content: "";
-  position: absolute;
-  left: 11px; top: 8px;
-  border-style: solid;
-  border-width: 6px 0 6px 9px;
-  border-color: transparent transparent transparent var(--accent-ink);
 }
 .logo b { color: var(--accent); font-weight: 900; }
 
