@@ -16,17 +16,17 @@
 
   // --- Video YouTube al clic ---
   // Ogni riquadro: <div class="yt" data-yt-id="ID_VIDEO" data-yt-title="Titolo">.
-  // Se data-yt-id è vuoto, il riquadro resta un segnaposto "In arrivo".
+  // Se data-yt-id è vuoto, il riquadro resta un segnaposto "Coming soon".
   var boxes = document.querySelectorAll(".yt[data-yt-id]");
   Array.prototype.forEach.call(boxes, function (box) {
     var id = (box.getAttribute("data-yt-id") || "").trim();
     if (!/^[A-Za-z0-9_-]{6,20}$/.test(id)) return;
 
-    var title = box.getAttribute("data-yt-title") || "Video di Replay Lab Studio";
+    var title = box.getAttribute("data-yt-title") || "Replay Lab Studio video";
     var btn = document.createElement("button");
     btn.type = "button";
     btn.className = "yt-play";
-    btn.setAttribute("aria-label", "Riproduci il video: " + title + " (carica YouTube)");
+    btn.setAttribute("aria-label", "Play video: " + title + " (loads YouTube)");
     box.appendChild(btn);
 
     btn.addEventListener("click", function () {
