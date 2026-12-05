@@ -1,1 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="16" fill="#3dff8f"/><path d="M25 18v28l22-14z" fill="#04140b"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Replay Lab Studio">
+  <rect width="512" height="512" rx="116" fill="#3dff8f"/>
+  <path d="M181 126 A150 150 0 1 0 331 126" fill="none" stroke="#04140b" stroke-width="34"/>
+  <path d="M356 91 L313 165 L278 108 Z" fill="#04140b"/>
+  <path d="M222 192 L222 320 L332 256 Z" fill="#04140b"/>
+</svg>
